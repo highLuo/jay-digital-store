@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jay Digital Store · 开发者工具与数字商品</title>
+<style>
+:root{--brand:#4A90E2;--brand2:#7FB3F5;--bg:#F5F9FE;--ink:#1c2b3a;--muted:#61758a;--line:#dbe7f5;--ok:#1a7f5a}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}header{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;padding:46px 0 38px}
+header h1{margin:0 0 8px;font-size:30px}header p{margin:0;opacity:.92;font-size:15px}
+nav{background:#fff;border-bottom:1px solid var(--line)}nav a{display:inline-block;padding:13px 16px;color:var(--muted);text-decoration:none;font-size:14px}nav a:hover{color:var(--brand)}
+main{padding:34px 0 60px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+h2{font-size:21px;margin:0 0 14px}.price{font-size:26px;color:var(--brand);font-weight:700;margin:6px 0}
+.sub{font-size:13px;color:var(--muted)}ul{margin:10px 0;padding-left:20px}li{margin:5px 0;font-size:14px}
+.tag{display:inline-block;background:#eaf3ff;color:var(--brand);border-radius:20px;padding:2px 10px;font-size:12px;margin-right:6px}
+.tag.gray{background:#eef1f4;color:var(--muted)}
+a.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:9px 18px;border-radius:8px;font-size:14px;margin-top:8px}
+a.btn:hover{background:#3579c4}
+.note{background:#fff8e6;border-left:4px solid #e8a33d;padding:12px 16px;border-radius:6px;font-size:13px;color:#6b5324}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13px}
+code{background:#f0f4f9;padding:1px 5px;border-radius:4px;font-size:12px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Jay Digital Store</h1>
+<p>本地优先的开发者工具与数字商品 · 一次买断，永久使用</p>
+</div></header>
+<nav><div class="wrap">
+<a href="#products">商品与定价</a><a href="privacy.html">隐私政策</a><a href="terms.html">服务条款</a><a href="refund.html">退款政策</a><a href="https://github.com/highLuo/jay-digital-store/issues">咨询 / 询价</a>
+</div></nav>
+<main class="wrap" id="products">
+<h2>商品与定价</h2>
+<p class="sub">首发挂售价，未经市场验证，会随反馈调整。本站只售数字商品，<strong>不提供人工代办服务</strong>。</p>
+
+<div class="grid">
+<div class="card">
+<span class="tag">热销</span><span class="tag gray">数字下载</span>
+<h3>FFmpeg 批量剪辑脚本工具包</h3>
+<div class="price">¥39 <span class="sub">/ 海外 $9</span></div>
+<p class="sub">47 个 Python 脚本 + 配套文档模板，本地命令行批量剪辑。</p>
+<ul>
+<li>切片 / 拼接 / 裁切 / 字幕叠加 / 响度 / 平台导出</li>
+<li>依赖 FFmpeg 6.1+ 与 Python 3.10+，仅标准库</li>
+<li><strong>实测范围：</strong><code>probe</code> / <code>cut</code> / <code>check</code> 3 个脚本已真实跑通；其余 44 个源码存在但未逐个验证</li>
+<li>随包保留 MIT LICENSE（版权归 kajisho5）</li>
+</ul>
+<a class="btn" href="https://github.com/highLuo/jay-digital-store/issues/new?title=%E5%92%A8%E8%AF%A2%3AFFmpeg%E8%84%9A%E6%9C%AC%E5%B7%A5%E5%85%B7%E5%8C%85">咨询 / 预订</a>
+</div>
+
+<div class="card">
+<span class="tag gray">单文件</span>
+<h3>scrapling_safe_fetch 安全抓取器</h3>
+<div class="price">¥19 <span class="sub">/ 海外 $5</span></div>
+<p class="sub">给 AI Agent 用的"不会越界"网页抓取器。</p>
+<ul>
+<li>只发 GET；禁私网 / Cookie / 代理 / CDP / 浏览器 / JS / POST</li>
+<li>只输出截断文本，控制上下文成本</li>
+<li>自身不绕验证码、不做反爬绕过</li>
+</ul>
+<a class="btn" href="https://github.com/highLuo/jay-digital-store/issues/new?title=%E5%92%A8%E8%AF%A2%3Ascrapling_safe_fetch">咨询 / 预订</a>
+</div>
+
+<div class="card">
+<span class="tag gray">Android TV</span>
+<h3>到点啦 TV 定时答题 App</h3>
+<div class="price">¥29 <span class="sub">/ 海外 $7</span></div>
+<p class="sub">儿童 / 学生 TV 端定时管控 + 答题解锁。</p>
+<ul>
+<li>22 点宵禁，答题可延长使用时长</li>
+<li>初中全学科题库版本，APK 直接安装</li>
+<li>不含第三方 API 套壳 / 成人内容 / 虚拟币元素</li>
+</ul>
+<a class="btn" href="https://github.com/highLuo/jay-digital-store/issues/new?title=%E5%92%A8%E8%AF%A2%3A%E5%88%B0%E7%82%B9%E5%95%A6TV">咨询 / 预订</a>
+</div>
+
+<div class="card">
+<span class="tag">组合</span><span class="tag gray">省 ¥8</span>
+<h3>三件套 Bundle</h3>
+<div class="price">¥79 <span class="sub">/ 海外 $19</span></div>
+<p class="sub">上述三件一次打包，单买合计 ¥87。</p>
+<ul><li>适合想一次拿到工具 + 抓取器 + App 的用户</li></ul>
+<a class="btn" href="https://github.com/highLuo/jay-digital-store/issues/new?title=%E5%92%A8%E8%AF%A2%3A%E4%B8%89%E4%BB%B6%E5%A5%97Bundle">咨询 / 预订</a>
+</div>
+</div>
+
+<div class="card" style="margin-top:18px">
+<h2>状态说明（如实）</h2>
+<div class="note">
+本站是<strong>公开的商品与定价页</strong>，用于展示商品、价格与售后条款。支付与自动发货通道<strong>尚未接入</strong>，因此当前按钮为"咨询 / 预订"而非"立即购买"。付款方式将在通道开通后补充到本页；在此之前不会收取任何款项。
+</div>
+<p class="sub" style="margin-top:12px">咨询请通过 GitHub Issues 提交；我们不收集银行卡号、CVV、验证码、身份证等敏感信息。</p>
+</div>
+</main>
+<footer><div class="wrap">
+Jay Digital Store · <a href="https://github.com/highLuo/jay-digital-store">源码与条款</a> · 页面上线：2026-12-01
+</div></footer>
+</body>
+</html>
